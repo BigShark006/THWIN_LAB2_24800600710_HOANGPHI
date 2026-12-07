@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             panel1 = new Panel();
-            lbNganh = new ListBox();
+            lbNganh = new ComboBox();
             txtDiem = new TextBox();
             rdoNu = new RadioButton();
             rdoNam = new RadioButton();
@@ -85,11 +85,11 @@
             // 
             // lbNganh
             // 
-            lbNganh.FormattingEnabled = true;
-            lbNganh.Items.AddRange(new object[] { "Công nghệ thông tin", "Quản trị kinh doanh", "Ngôn ngữ anh" });
-            lbNganh.Location = new Point(67, 126);
+            lbNganh.DropDownStyle = ComboBoxStyle.DropDownList;
+            lbNganh.Items.AddRange(new object[] { "Công nghệ thông tin", "Quản trị kinh doanh", "Kỹ thuật Công trình" });
+            lbNganh.Location = new Point(87, 119);
             lbNganh.Name = "lbNganh";
-            lbNganh.Size = new Size(158, 19);
+            lbNganh.Size = new Size(240, 23);
             lbNganh.TabIndex = 8;
             // 
             // txtDiem
@@ -209,11 +209,12 @@
             // 
             // btnThem
             // 
-            btnThem.BackColor = Color.GreenYellow;
-            btnThem.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold);
-            btnThem.Location = new Point(27, 218);
+            btnThem.BackColor = Color.SeaGreen;
+            btnThem.ForeColor = Color.White;
+            btnThem.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            btnThem.Location = new Point(18, 215);
             btnThem.Name = "btnThem";
-            btnThem.Size = new Size(160, 74);
+            btnThem.Size = new Size(96, 36);
             btnThem.TabIndex = 2;
             btnThem.Text = "Thêm";
             btnThem.UseVisualStyleBackColor = false;
@@ -221,10 +222,11 @@
             // btnCapNhat
             // 
             btnCapNhat.BackColor = Color.DodgerBlue;
-            btnCapNhat.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold);
-            btnCapNhat.Location = new Point(193, 218);
+            btnCapNhat.ForeColor = Color.White;
+            btnCapNhat.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            btnCapNhat.Location = new Point(120, 215);
             btnCapNhat.Name = "btnCapNhat";
-            btnCapNhat.Size = new Size(160, 74);
+            btnCapNhat.Size = new Size(96, 36);
             btnCapNhat.TabIndex = 2;
             btnCapNhat.Text = "Cập nhật";
             btnCapNhat.UseVisualStyleBackColor = false;
@@ -232,10 +234,11 @@
             // btnXoa
             // 
             btnXoa.BackColor = Color.IndianRed;
-            btnXoa.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold);
-            btnXoa.Location = new Point(359, 218);
+            btnXoa.ForeColor = Color.White;
+            btnXoa.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            btnXoa.Location = new Point(222, 215);
             btnXoa.Name = "btnXoa";
-            btnXoa.Size = new Size(160, 74);
+            btnXoa.Size = new Size(96, 36);
             btnXoa.TabIndex = 2;
             btnXoa.Text = "Xóa";
             btnXoa.UseVisualStyleBackColor = false;
@@ -243,10 +246,11 @@
             // btnLamMoi
             // 
             btnLamMoi.BackColor = Color.Gray;
-            btnLamMoi.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold);
-            btnLamMoi.Location = new Point(525, 218);
+            btnLamMoi.ForeColor = Color.White;
+            btnLamMoi.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            btnLamMoi.Location = new Point(324, 215);
             btnLamMoi.Name = "btnLamMoi";
-            btnLamMoi.Size = new Size(160, 74);
+            btnLamMoi.Size = new Size(96, 36);
             btnLamMoi.TabIndex = 2;
             btnLamMoi.Text = "Làm mới";
             btnLamMoi.UseVisualStyleBackColor = false;
@@ -262,26 +266,28 @@
             // 
             // txtTimKiem
             // 
-            txtTimKiem.Location = new Point(93, 308);
+            txtTimKiem.Location = new Point(93, 261);
             txtTimKiem.Name = "txtTimKiem";
-            txtTimKiem.Size = new Size(449, 23);
+            txtTimKiem.Size = new Size(300, 23);
             txtTimKiem.TabIndex = 4;
             // 
             // dgvKetQua
             // 
             dgvKetQua.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvKetQua.BackgroundColor = Color.White;
+            dgvKetQua.RowHeadersVisible = false;
             dgvKetQua.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvKetQua.Columns.AddRange(new DataGridViewColumn[] { colMSSV, colHoTen, colNgaySinh, colGioiTinh, colNganh, colDiem });
-            dgvKetQua.Location = new Point(27, 337);
+            dgvKetQua.Location = new Point(18, 292);
             dgvKetQua.Name = "dgvKetQua";
-            dgvKetQua.Size = new Size(658, 150);
+            dgvKetQua.Size = new Size(658, 235);
             dgvKetQua.TabIndex = 5;
             // 
             // label9
             // 
             label9.AutoSize = true;
             label9.ForeColor = Color.Navy;
-            label9.Location = new Point(27, 507);
+            label9.Location = new Point(18, 540);
             label9.Name = "label9";
             label9.Size = new Size(103, 15);
             label9.TabIndex = 6;
@@ -320,7 +326,7 @@
             // txtTong
             // 
             txtTong.AutoSize = true;
-            txtTong.Location = new Point(132, 508);
+            txtTong.Location = new Point(132, 540);
             txtTong.Name = "txtTong";
             txtTong.Size = new Size(16, 15);
             txtTong.TabIndex = 7;
@@ -330,7 +336,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(712, 531);
+            ClientSize = new Size(700, 572);
             Controls.Add(txtTong);
             Controls.Add(label9);
             Controls.Add(dgvKetQua);
@@ -342,32 +348,12 @@
             Controls.Add(panel1);
             Controls.Add(label8);
             Name = "Form1";
-            Text = "Form1";
+            Text = "Quản Lý Sinh Viên";
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)dgvKetQua).EndInit();
             ResumeLayout(false);
             PerformLayout();
-        }
-
-        private void btnLamMoi_Click(object sender, EventArgs e)
-        {
-            throw new NotImplementedException();
-        }
-
-        private void btnXoa_Click(object sender, EventArgs e)
-        {
-            throw new NotImplementedException();
-        }
-
-        private void btnCapNhat_Click(object sender, EventArgs e)
-        {
-            throw new NotImplementedException();
-        }
-
-        private void btnThem_Click(object sender, EventArgs e)
-        {
-            throw new NotImplementedException();
         }
 
         #endregion
@@ -382,7 +368,7 @@
         private RadioButton rdoNam;
         private Label label6;
         private Label label5;
-        private ListBox lbNganh;
+        private ComboBox lbNganh;
         private TextBox txtDiem;
         private Label label7;
         private Label label1;
